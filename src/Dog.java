@@ -1,6 +1,7 @@
-public class Dog implements Animal{
+public class Urhajo implements  Flyable{
+
     @Override
-    public void speak() {
-        System.out.println("A kutya ugat!!");
+    public void fly_obj() {
+        System.out.println("Az űrhajó repül!!");
     }
 }
