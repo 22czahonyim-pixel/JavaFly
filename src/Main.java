@@ -1,6 +1,13 @@
 class Main{
     public static void main(String[] args){
-        Dog kuyta = new Dog();
-        kuyta.speak();
+        Urhajo urhajo = new Urhajo();
+        Repulogep repcsi = new Repulogep();
+        Helikopter kopter = new Helikopter();
+
+
+        urhajo.fly_obj();
+        repcsi.fly_obj();
+        kopter.fly_obj();
+
     }
 }
