@@ -1,3 +1,3 @@
-public interface Animal {
-     void speak();
+public interface Flyable {
+    void fly_obj();
 }
